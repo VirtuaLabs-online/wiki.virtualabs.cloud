@@ -23,7 +23,7 @@ const sidebars = {
     // Products Section
     {
       type: 'category',
-      label: 'Products',
+      label: 'VirtuaLabs Products Guides',
       collapsed: false,
       items: [
         {
@@ -100,8 +100,8 @@ const sidebars = {
     // Guides Section
     {
       type: 'category',
-      label: 'Guides',
-      collapsed: true,
+      label: 'Unity / VRChat Guides',
+      collapsed: false,
       items: [
         'guide-hub',
         {
