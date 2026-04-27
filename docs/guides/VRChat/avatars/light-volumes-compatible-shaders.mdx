@@ -1,0 +1,69 @@
+---
+title: Shader Support for Light Volumes
+description: Reference list of VRC Light Volumes compatible avatar shaders and the versions where support was added.
+sidebar_position: 3
+---
+
+This page is the reference list for shaders that RED_SIM marks as compatible with VRC Light Volumes 2.0.0.
+
+## Most Common Avatar Shaders
+
+These are the ones most users are likely to care about first.
+
+| Shader | Supported since | Official source |
+| --- | --- | --- |
+| Poiyomi Toon Shader | `v9.2.67` | [Poiyomi](https://www.poiyomi.com/) |
+| lilToon Shader | `v2.0.0` | [lilToon](https://github.com/lilxyzw/lilToon) |
+| Mochies Unity Shaders | `v1.62.3` | [Mochies Unity Shaders](https://github.com/MochiesCode/Mochies-Unity-Shaders) |
+| Orels Unity Shaders (Toon and PBR) | `v7.0.0 Dev 23` | [Orels Unity Shaders](https://shaders.orels.sh/) |
+| RealToon | `v5.0.13` | [RealToon](https://assetstore.unity.com/packages/vfx/shaders/realtoon-shader-65518) |
+| UnlitWF Shaders | `2025/08/03 (2.10.0)` | [UnlitWF](https://github.com/whiteflare/Unlit_WF_ShaderSuite) |
+
+## Other Supported Shaders
+
+For each shader:
+
+- **Supported since** comes from RED_SIM's compatibility page
+- **Update source** points to the official distribution channel or project source you should check for updates
+
+| Shader | Supported since | Update source |
+| --- | --- | --- |
+| Filamented by Silent | `Jul 05, 2025` | [Silent GitLab](https://gitlab.com/s-ilent) |
+| Silent Cel Shading Shader | `Jul 21, 2025` | [Silent GitLab](https://gitlab.com/s-ilent) |
+| Silent Clear Water | `Jul 20, 2025` | [Silent GitLab](https://gitlab.com/s-ilent) |
+| Silent Crispy Foliage | `Jul 20, 2025` | [Silent GitLab](https://gitlab.com/s-ilent) |
+| Unity Standard Particles Plus by Silent | `Jul 21, 2025` | [Silent GitLab](https://gitlab.com/s-ilent) |
+| Graphlit Shaders and Shader Editor by z3y | `v2.0.1` | [Graphlit](https://github.com/z3y/Graphlit) |
+| Unity Baked Volumetrics - Fork by Ikeiwa | `not specified` | Official project source |
+| Unity Shaders Plus | `v3` | Official project source |
+| GeneLit by Momoma | `v1.0.8` | Official project source |
+| Cottonfox Fur Shader | `not specified` | Official project source |
+| Moriohs Toon Shader | `v2.1.0` | [Morioh GitLab](https://gitlab.com/Morioh) |
+| Quantum Shader | `Jul 24, 2025` | Official project source |
+| Warren's Fast Fur Shader | `v5.1.0` | Official Gumroad/source page |
+| ACLS Shader | `v2.31` | Official BOOTH page |
+| The Gaze Shader | `v1.0` | Official project source |
+| Xiexe's Unity Shaders | `v3.7.0` | Official project source |
+
+:::info
+Not every compatible shader is listed by RED_SIM, and not every listed shader uses the same update workflow. Always prefer the shader author's official distribution page over random reuploads or mirrors.
+:::
+
+## What World Creators Should Tell Users
+
+If your world uses VRC Light Volumes:
+
+- tag the world with **`vrclightvolumes`**
+- make it obvious in your world info or docs that modern avatar shaders are recommended
+- do not be shy about telling users to update their shaders
+- keep light probes around as a compatibility fallback if needed, but do not present them as the preferred long-term path
+
+## What This List Means
+
+This list should be read as:
+
+- if the shader is here, users should usually update it instead of giving up
+- if the avatar still does not work after updating, check for toggles or material-version issues
+- if the shader is missing, check the shader's official docs before assuming it is unsupported
+
+For the actual update workflow, continue to [Updating Avatar Shaders for Light Volumes](./light-volumes-updating-shaders).

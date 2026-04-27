@@ -1,0 +1,106 @@
+---
+title: Installation and Setup
+description: How to install ALCOM and set up VRChat projects without unnecessary friction.
+sidebar_position: 2
+---
+
+## Pick the Right Build
+
+ALCOM is available on:
+
+- Windows
+- macOS
+- Linux
+
+Download it from the official page:
+
+- [ALCOM downloads](https://vrc-get.anatawa12.com/en/alcom/)
+
+If you prefer to inspect the project itself:
+
+- [vrc-get / ALCOM source](https://github.com/vrc-get/vrc-get)
+
+## Why This Matters
+
+One of ALCOM's biggest advantages is that it is not locked to a single desktop platform. If your workflow crosses Windows, macOS, or Linux, that alone makes it easier to standardize on.
+
+## First Setup Checklist
+
+When installing ALCOM for the first time:
+
+1. Install the build for your platform.
+2. Launch it once and complete any initial setup prompts.
+3. Verify your Unity install is visible and your projects can be opened.
+4. Add only the repositories you actually plan to use.
+5. Create a test project or add an existing one before touching a production project.
+
+:::tip
+Treat your first ALCOM project as a dry run. Confirm that project opening, package installs, and updates behave the way you expect before using it on a critical world or avatar.
+:::
+
+<div
+  style={{
+    margin: '1.5rem 0',
+    padding: '1rem',
+    border: '1px solid var(--ifm-toc-border-color)',
+    borderRadius: '8px',
+    backgroundColor: 'var(--ifm-background-surface-color)',
+  }}
+>
+  <img
+    src="/img/examples/alcom/alcom-settings.webp"
+    alt="ALCOM settings view showing preferences and project-management defaults."
+    style={{ display: 'block', width: '100%', borderRadius: '6px' }}
+  />
+  <p style={{ margin: '0.85rem 0 0', fontSize: '0.95rem' }}>
+    Settings are worth a quick pass early on so your project paths and general defaults do not turn into cleanup work later.
+  </p>
+</div>
+
+## Creating or Adding Projects
+
+In practice, most creators will do one of two things:
+
+- create a new project from a template
+- add an existing project to ALCOM and continue from there
+
+<div
+  style={{
+    margin: '1.5rem 0',
+    padding: '1rem',
+    border: '1px solid var(--ifm-toc-border-color)',
+    borderRadius: '8px',
+    backgroundColor: 'var(--ifm-background-surface-color)',
+  }}
+>
+  <img
+    src="/img/examples/alcom/alcom-create-project.webp"
+    alt="ALCOM create project flow showing template or project creation options."
+    style={{ display: 'block', width: '100%', borderRadius: '6px' }}
+  />
+  <p style={{ margin: '0.85rem 0 0', fontSize: '0.95rem' }}>
+    New-project creation in ALCOM. This is the view that matters if you want a repeatable starting point instead of rebuilding project setup from scratch.
+  </p>
+</div>
+
+ALCOM's template system is one of the main reasons to take project setup seriously in the first place.
+
+ALCOM release notes describe a **project template system** that can create templates inside ALCOM, install multiple VPM packages at once, import `unitypackage` content, and create blank projects.
+
+That makes it a strong fit for teams, recurring world setups, repeatable avatar baselines, and troubleshooting projects you want to rebuild quickly.
+
+If templates are going to be part of your normal workflow, read [Templates and Project Starters](./templates-and-starters) before you settle into habits you will have to undo later.
+
+## If You Are Switching From Older Tooling
+
+If you already touched older VRChat package tools before moving to ALCOM, the transition is usually straightforward because ALCOM is designed to reuse shared project and repository settings where possible.
+
+That means switching does not have to be a dramatic migration event. In most cases it is just a workflow change.
+
+## Recommended Setup Habits
+
+- Keep Unity, packages, and project storage in predictable locations.
+- Avoid extremely long Windows paths for VRChat projects.
+- Keep one stable test project around for package experiments.
+- Do not add every repository you can find just because it exists.
+- Prefer repeatable templates over manually rebuilding the same setup every time.

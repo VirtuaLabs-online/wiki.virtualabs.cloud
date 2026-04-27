@@ -1,0 +1,208 @@
+---
+title: Package Management
+description: How to use ALCOM for package repositories, installs, updates, changelogs, and safe upgrade habits in VRChat projects.
+sidebar_position: 3
+---
+
+Package management is where ALCOM really earns its keep.
+
+Templates are a big part of that story too, because they let you start from a better baseline before package maintenance even begins.
+
+Its main strengths are:
+
+- fast installs
+- fast updates
+- multi-package operations
+- changelog visibility
+- an ecosystem built on `vrc-get`
+
+<div
+  style={{
+    margin: '1.5rem 0',
+    padding: '1rem',
+    border: '1px solid var(--ifm-toc-border-color)',
+    borderRadius: '8px',
+    backgroundColor: 'var(--ifm-background-surface-color)',
+  }}
+>
+  <img
+    src="/img/examples/alcom/alcom-project-detail.webp"
+    alt="ALCOM project detail view showing project package state."
+    style={{ display: 'block', width: '100%', borderRadius: '6px' }}
+  />
+  <p style={{ margin: '0.85rem 0 0', fontSize: '0.95rem' }}>
+    Project detail view. This is where package state stops being abstract and starts affecting the actual avatar or world you are maintaining.
+  </p>
+</div>
+
+## Core Package Habits
+
+The healthy ALCOM workflow is simple:
+
+1. Start from a clean template when the project type is something you repeat often.
+2. Add the repositories you trust.
+3. Install only what the project actually needs.
+4. Read changelogs before major upgrades.
+5. Upgrade deliberately, not impulsively.
+6. Test after package changes, especially on world projects.
+
+## Why ALCOM Feels Better Here
+
+According to the ALCOM product page, one of its headline advantages is significantly faster package installation and the ability to install multiple packages simultaneously.
+
+It also surfaces package changelog links directly when available, which makes it much easier to review what changed before you upgrade.
+
+## Repositories
+
+Good repository hygiene matters more than people think.
+
+Recommended habits:
+
+- add only repositories you actually use
+- know where each package is coming from
+- avoid overlapping repositories unless you understand the consequences
+- periodically clean up stale repositories and cached clutter
+
+<div
+  style={{
+    margin: '1.5rem 0',
+    padding: '1rem',
+    border: '1px solid var(--ifm-toc-border-color)',
+    borderRadius: '8px',
+    backgroundColor: 'var(--ifm-background-surface-color)',
+  }}
+>
+  <img
+    src="/img/examples/alcom/alcom-repositories.webp"
+    alt="ALCOM repository management screen showing configured repositories."
+    style={{ display: 'block', width: '100%', borderRadius: '6px' }}
+  />
+  <p style={{ margin: '0.85rem 0 0', fontSize: '0.95rem' }}>
+    Repository management. If a package situation looks strange, this is one of the first places worth checking.
+  </p>
+</div>
+
+If you are comfortable with CLI tools, `vrc-get` also exposes repository management commands like:
+
+- `repo list`
+- `repo add`
+- `repo remove`
+- `repo cleanup`
+
+Source:
+
+- [vrc-get repository commands](https://github.com/vrc-get/vrc-get)
+
+## Before Updating Packages
+
+Before any meaningful package upgrade:
+
+- commit your project or create a backup
+- read the changelog
+- know whether the update is feature-driven or compatibility-driven
+- expect shader, prefab, or package interaction changes on larger upgrades
+
+:::warning
+Do not treat package updates like harmless app updates. In VRChat projects, package changes can alter menus, controllers, prefabs, layers, scripts, and upload behavior.
+:::
+
+<div
+  style={{
+    margin: '1.5rem 0',
+    padding: '1rem',
+    border: '1px solid var(--ifm-toc-border-color)',
+    borderRadius: '8px',
+    backgroundColor: 'var(--ifm-background-surface-color)',
+  }}
+>
+  <img
+    src="/img/examples/alcom/alcom-package-browser.webp"
+    alt="ALCOM package browser showing installable packages and versions."
+    style={{ display: 'block', width: '100%', borderRadius: '6px' }}
+  />
+  <p style={{ margin: '0.85rem 0 0', fontSize: '0.95rem' }}>
+    Package browsing in ALCOM. This is where good habits matter most, because every package you add becomes part of your long-term maintenance burden.
+  </p>
+</div>
+
+## Safe Upgrade Pattern
+
+Use this pattern for important updates:
+
+1. Commit or back up the project.
+2. Update one package group at a time.
+3. Re-open the project and let Unity settle.
+4. Test the avatar or world.
+5. Only then continue with the next package set.
+
+That is slower than blind upgrading, but much faster than recovering from a broken project.
+
+<div
+  style={{
+    margin: '1.5rem 0',
+    padding: '1rem',
+    border: '1px solid var(--ifm-toc-border-color)',
+    borderRadius: '8px',
+    backgroundColor: 'var(--ifm-background-surface-color)',
+  }}
+>
+  <img
+    src="/img/examples/alcom/alcom-package-updates.webp"
+    alt="ALCOM package update view showing available updates for a project."
+    style={{ display: 'block', width: '100%', borderRadius: '6px' }}
+  />
+  <p style={{ margin: '0.85rem 0 0', fontSize: '0.95rem' }}>
+    Update workflow. This is the moment where ALCOM is convenient, but where you still want discipline.
+  </p>
+</div>
+
+## ALCOM Features Worth Using
+
+ALCOM release notes and docs highlight a few quality-of-life features worth leaning on:
+
+- **Upgrade all** style workflows
+- package search by display name, id, and aliases
+- direct **CHANGELOG** access
+- support for custom templates
+- package operations that can happen in batches
+
+<div
+  style={{
+    margin: '1.5rem 0',
+    padding: '1rem',
+    border: '1px solid var(--ifm-toc-border-color)',
+    borderRadius: '8px',
+    backgroundColor: 'var(--ifm-background-surface-color)',
+  }}
+>
+  <img
+    src="/img/examples/alcom/alcom-multi-package-update.webp"
+    alt="ALCOM multi-package update view showing several packages managed together."
+    style={{ display: 'block', width: '100%', borderRadius: '6px' }}
+  />
+  <p style={{ margin: '0.85rem 0 0', fontSize: '0.95rem' }}>
+    Batch operations are one of the places where ALCOM feels especially good, as long as you still update in sensible groups and test between jumps.
+  </p>
+</div>
+
+Those do not replace judgment, but they make maintenance less tedious.
+
+## When to Reach for vrc-get
+
+ALCOM is the friendly layer.
+`vrc-get` is the power-user layer.
+
+If you need:
+
+- scripting
+- CI-friendly package handling
+- repository operations from the command line
+- more explicit package-management control
+
+then `vrc-get` is worth learning alongside ALCOM.
+
+See:
+
+- [vrc-get CLI](https://vrc-get.anatawa12.com/en/cli/)
+
+If your real leverage in ALCOM comes from reusable project baselines, also read [Templates and Project Starters](./templates-and-starters).

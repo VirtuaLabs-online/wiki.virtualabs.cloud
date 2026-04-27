@@ -1,0 +1,8 @@
+{
+  "label": "Example Settings",
+  "position": 5,
+  "link": {
+    "type": "doc",
+    "id": "guides/Bakery/presets/index"
+  }
+}

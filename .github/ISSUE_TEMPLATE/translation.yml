@@ -1,0 +1,28 @@
+name: Translation or new language
+description: Suggest translation work or request support for a new locale.
+title: "[Translation]: "
+labels:
+  - documentation
+  - translation
+body:
+  - type: input
+    id: locale
+    attributes:
+      label: Locale
+      description: Which language or locale is this about?
+      placeholder: ja, de, fr
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope
+      description: What should be translated or added?
+      placeholder: Translate the ALCOM section and the Bakery decision guide
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Notes
+      description: Any special terminology, contributor context, or related links?

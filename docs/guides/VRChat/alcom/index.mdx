@@ -1,0 +1,84 @@
+---
+title: ALCOM for VRChat Projects
+description: ALCOM-first guidance for creating, updating, and maintaining VRChat avatar and world projects.
+sidebar_position: 1
+---
+
+ALCOM is the project-management path this guide recommends for VRChat creators.
+
+It is fast, cross-platform, open source, and built around the same package-management layer that matters in practice: VRChat packages, repositories, project setup, and update flow.
+
+<div
+  style={{
+    margin: '1.5rem 0',
+    padding: '1rem',
+    border: '1px solid var(--ifm-toc-border-color)',
+    borderRadius: '8px',
+    backgroundColor: 'var(--ifm-background-surface-color)',
+  }}
+>
+  <img
+    src="/img/examples/alcom/alcom-project-list.webp"
+    alt="ALCOM project list showing the main dashboard for managing VRChat projects."
+    style={{ display: 'block', width: '100%', borderRadius: '6px' }}
+  />
+  <p style={{ margin: '0.85rem 0 0', fontSize: '0.95rem' }}>
+    ALCOM's main project view. This is the screen that should feel familiar before you start doing real package work.
+  </p>
+</div>
+
+Sources:
+
+- [ALCOM](https://vrc-get.anatawa12.com/en/alcom/)
+- [vrc-get / ALCOM GitHub](https://github.com/vrc-get/vrc-get)
+
+## Why Use ALCOM
+
+ALCOM has a few advantages that make it easier to recommend than the usual official tooling:
+
+- runs on **Windows, macOS, and Linux**
+- installs and updates packages quickly
+- can install or update **multiple packages at once**
+- exposes package **CHANGELOG** links directly when available
+- uses the `vrc-get` ecosystem underneath, which makes its behavior more legible for advanced users
+- can work with the same shared project and repository settings if you already touched older tooling before
+
+:::tip Recommended default
+If you are starting a VRChat avatar or world project today, use **ALCOM** as your project and package manager.
+:::
+
+:::info Why templates deserve attention
+One of ALCOM's strongest practical features is its project-template workflow. If you create more than a few VRChat projects, templates are where ALCOM starts saving real time instead of just feeling nicer than older tooling.
+:::
+
+## What This Guide Covers
+
+| Page | Use it for |
+| --- | --- |
+| [Installation and Setup](./installation-and-setup) | Installing ALCOM, picking the right build, and getting a clean project-management environment |
+| [Templates and Project Starters](./templates-and-starters) | Building repeatable avatar and world starting points instead of rebuilding setup every time |
+| [Package Management](./package-management) | Repositories, package installs, upgrades, changelog checking, and safe update habits |
+| [Maintenance and Recovery](./maintenance-and-recovery) | Keeping projects healthy, backing them up, recovering from mistakes, and switching machines cleanly |
+
+## Recommended Workflow
+
+1. Install ALCOM and verify it launches correctly.
+2. Decide whether this project should start from a reusable template.
+3. Create or add your VRChat project.
+4. Add the repositories you actually need.
+5. Install only the packages the project needs.
+6. Read changelogs before major upgrades.
+7. Use version control and backups before risky package or Unity changes.
+
+:::info What to notice in the screenshots
+The useful ALCOM screenshots are the ones that show project state, package state, and repository state clearly. Those are the parts of the client that actually affect day-to-day VRChat work.
+:::
+
+## What ALCOM Is Not
+
+ALCOM is not your substitute for version control.
+
+Use ALCOM to manage projects and packages.
+Use Git or Plastic to track changes and protect work.
+
+That distinction matters a lot in VRChat projects where one bad import, package upgrade, or prefab change can cost hours.

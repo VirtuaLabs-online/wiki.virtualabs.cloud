@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Questions or community discussion
+    url: https://discord.gg/UqrR4AVAPk
+    about: Use Discord for general questions or discussion that is not a concrete repo issue.

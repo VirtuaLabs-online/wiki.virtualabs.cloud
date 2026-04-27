@@ -1,0 +1,41 @@
+---
+title: Bakery Lightmapper Guide
+description: Practical Bakery guidance for VRChat world creators covering render modes, directional lighting, performance tradeoffs, and example settings.
+sidebar_position: 1
+---
+
+This section covers practical Bakery Lightmapper decisions for VRChat world creators working in Unity 2022, with a focus on render modes, directional modes, lightmap memory, shader compatibility, and scenario-based example settings.
+
+The technical behavior discussed here is grounded in the [Bakery manual](https://geom.io/bakery/wiki/index.php?title=Manual#Render_mode), then translated into production guidance for VRChat worlds where stable lighting, reasonable VRAM use, and avatar integration matter more than theoretical maximum quality.
+
+:::tip Recommended starting point
+For most static scenes, start with **Full Lighting + MonoSH + L2 probes** and adjust from there.
+:::
+
+:::info General rule
+Use **MonoSH** as the default. Move to **SH** when the scene depends on strong colored light arriving from several directions. Move to **Shadowmask** when real-time direct response matters.
+:::
+
+## Read This In Order
+
+If you want the shortest useful path through this guide:
+
+1. Start with [Decision Guide](./decision-guide) for the fast answer.
+2. Read [Render Modes](./render-modes) and [Directional Modes](./directional-modes) to pick the actual bake setup.
+3. Use [Texel Density and Resolution Control](./texel-density) and [Lightmap Groups](./lightmap-groups) to tune quality and memory.
+4. Use [Light Probes vs VRC Light Volumes](./light-probes-vs-light-volumes) if avatar and dynamic-object lighting matter.
+5. Finish with [Best Practices](./best-practices) before committing to the final bake.
+
+| Page | Use it for |
+| --- | --- |
+| [Render Modes](./render-modes) | Choosing between Full Lighting, Indirect, Shadowmask, Subtractive, and AO-only. |
+| [Directional Modes](./directional-modes) | Comparing None, Dominant Direction, MonoSH, SH, and RNM. |
+| [VRAM and Performance](./vram-and-performance) | Estimating runtime texture cost and downgrade paths. |
+| [Lightmap Groups](./lightmap-groups) | Controlling atlas boundaries, rebake scope, directional overrides, and light isolation in VRChat worlds. |
+| [Texel Density and Resolution Control](./texel-density) | Using Texels Per Unit, Scale in Lightmap, checker preview, and atlas preview without overspending memory. |
+| [Light Probes vs VRC Light Volumes](./light-probes-vs-light-volumes) | Choosing how avatars and dynamic objects should receive baked scene lighting in VRChat. |
+| [Example Settings](./presets/) | Suggested starting points for common VRChat world lighting scenarios, including night scenes, neon-heavy areas, daylight exteriors, and interiors. |
+| [Decision Guide](./decision-guide) | Fast setup selection for common lighting goals. |
+| [Best Practices](./best-practices) | Common mistakes, testing habits, and production checks. |
+
+Rule of thumb: **MonoSH** for most realistic VRChat worlds. **SH** for neon-heavy or multi-colored directional lighting. **Shadowmask** when dynamic direct lighting, shadows, or specular response from real-time lights matters.

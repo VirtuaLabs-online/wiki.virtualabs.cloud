@@ -1,0 +1,33 @@
+name: Docs fix
+description: Report unclear, incorrect, outdated, or broken documentation.
+title: "[Docs Fix]: "
+labels:
+  - documentation
+body:
+  - type: textarea
+    id: page
+    attributes:
+      label: Page or section
+      description: Link the page or describe where the problem is.
+      placeholder: docs/guides/Bakery/decision-guide.mdx
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What is wrong
+      description: Describe the issue clearly.
+      placeholder: The page says X, but in current usage Y is correct.
+    validations:
+      required: true
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: Suggested fix
+      description: If you know how it should read, tell us here.
+      placeholder: Replace the current note with...
+  - type: textarea
+    id: sources
+    attributes:
+      label: Sources or references
+      description: Add links, screenshots, or references if they help.
